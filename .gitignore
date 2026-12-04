@@ -1,0 +1,8 @@
+__pycache__/
+*.pyc
+ai-env/
+venv/
+.env
+.ipynb_checkpoints/
+student_analysis_results.csv
+student_clusters.csv
